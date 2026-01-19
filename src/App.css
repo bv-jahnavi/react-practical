@@ -1,0 +1,111 @@
+#root {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 2rem 1.25rem 3rem;
+  text-align: left;
+}
+
+.pageHeader {
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+}
+
+.pageTitle {
+  margin: 0;
+  font-size: 2.25rem;
+  line-height: 1.1;
+  letter-spacing: -0.02em;
+}
+
+.pageSubtitle {
+  margin: 0;
+  color: rgba(255, 255, 255, 0.72);
+  max-width: 70ch;
+}
+
+@media (prefers-color-scheme: light) {
+  .pageSubtitle {
+    color: rgba(0, 0, 0, 0.6);
+  }
+}
+
+.todoApp {
+  margin-top: 1.5rem;
+  display: grid;
+  gap: 1.25rem;
+}
+
+.todoForm {
+  border-bottom: 1px solid #000;
+  padding-bottom: 30px;
+}
+
+.todoLabel {
+  display: block;
+  font-weight: 600;
+  margin-bottom: 0.5rem;
+}
+
+.todoRow {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  gap: 0.75rem;
+}
+
+.todoInput {
+  padding: 0.75rem 0.9rem;
+  border-radius: 10px;
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  background: rgba(0, 0, 0, 0.2);
+  color: inherit;
+}
+
+.todoInput:focus {
+  outline: none;
+  border-color: rgba(100, 108, 255, 0.7);
+  box-shadow: 0 0 0 3px rgba(100, 108, 255, 0.25);
+}
+
+.todoButton {
+  padding: 0.75rem 1rem;
+  border-radius: 10px;
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  background: rgba(100, 108, 255, 0.18);
+  color: inherit;
+  font-weight: 600;
+}
+
+.todoButton:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.todoListWrap {
+  display: grid;
+  gap: 0.5rem;
+}
+
+.todoHeading {
+  margin: 0;
+  font-size: 1.1rem;
+}
+
+.todoEmpty {
+  margin: 0;
+  color: rgba(255, 255, 255, 0.72);
+}
+
+.todoList {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: grid;
+  gap: 0.5rem;
+}
+
+.todoItem {
+  padding-bottom: 10px;  
+  border-bottom: 1px solid #000;
+  margin-bottom: 10px;
+}
